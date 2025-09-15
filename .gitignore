@@ -19,22 +19,8 @@ backend/.env
 backend/config
 frontend/public
 frontend/.gitignore
-frontend/eslint.config.js
-frontend/package-lock.json
-frontend/package.json
-frontend/postcss.config.js
-frontend/tailwind.config.js
-frontend/vite.config.js
 frontend/src/assets
 frontend/README.md
-
-
-backend/package-lock.json
-backend/package.json
-
-
-
-
 
 # =====================
 # Logs
